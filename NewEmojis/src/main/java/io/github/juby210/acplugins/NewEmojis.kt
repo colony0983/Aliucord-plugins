@@ -103,7 +103,7 @@ class NewEmojis : Plugin() {
                 }
 
                 fun getUrl(code: String, new: Boolean) =
-                    "https://jdecked.github.io/twemoji/v/${if (new) "16.0.1" else "14.1.1"}/72x72/$code.png"
+                    "https://jdecked.github.io/twemoji/v/${if (new) "17.0.3" else "14.1.1"}/72x72/$code.png"
             }
         )
     }
